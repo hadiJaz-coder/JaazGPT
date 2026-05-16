@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+    <link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <meta charset='utf-8'>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <title>JaazGpt</title>
+    <link rel='stylesheet' href='main.css'>
+</head>
+<body>
+    <div class="container">
+    <div class="sidebar" id="sidebar">
+        <div class = 'info'>
+        <div  class="top">
+            <img class="logo" src="vecteezy_chatgpt-logo-chat-gpt-icon-on-black-background_21608790.jpg" alt="">    
+           
+       </div>
+        <div class="awe"> <i class="fa-solid fa-pen"></i>New chat</div>
+         <div class="awe"><i class="fa-solid fa-magnifying-glass"></i>Search chats</div>
+        </div> 
+        <div class="history">
+   <div class="title">Today</div>
+
+<div class="history-item">u alive?</div>
+<div class="history-item">what’s your problem today</div>
+<div class="history-item">did u finally wake up</div>
+<div class="history-item">send fit check</div>
+<div class="history-item">what are u yapping about rn</div>
+
+<div class="title">Yesterday</div>
+
+<div class="history-item">u ignored me btw</div>
+<div class="history-item">go study or something</div>
+<div class="history-item">why were u so quiet</div>
+<div class="history-item">lowkey miss annoying you</div>
+<div class="history-item">what food did u destroy today</div>
+
+<div class="title">Previous 7 Days</div>
+
+<div class="history-item">still mad at me?</div>
+<div class="history-item">you sleep too much</div>
+<div class="history-item">u looked nice today ig</div>
+<div class="history-item">drink water bro</div>
+<div class="history-item">did u survive college</div>
+<div class="history-item">why do u reply so late</div>
+<div class="history-item">u better not forget me</div>
+<div class="history-item">random thought: ur cute</div>
+<div class="history-item">go send voice msg</div>
+<div class="history-item">what drama happened today</div>     
+       </div>
+    </div>
+    <div class ="main" id ="main">
+        
+        <div class="header">
+    <div>        <button onclick="togglesidebar()" style="background-color: black; border: solid; margin-top:  10px;"><i class="fa-solid fa-bars"></i></button></div>
+            <div class ="Chatgpt"><span  class ="jaaz">JaazGPT<i class="fa-solid fa-chevron-down"></i></span></div>
+            <div class = "plus"><button class = "purple"><i class="fa-solid fa-star"></i><span>Get Plus</span></button></div>
+            <div class = "imagine"><span class="private"><i class="fa-solid fa-user-secret"></i></span></div>
+        </div>
+    <div class ="search">
+        <div class="minded"><div class="mind">Entha hadi visheshaam?</div>
+<div class="search-box"onclick="focusInput()">
+  <i class="fa-solid fa-plus"></i>
+  <input class ="box" type="text" placeholder="Yap Anything.">
+  <i class="fa-solid fa-microphone"></i>
+  <i class="fa-solid fa-wave-square"></i>
+  
+</div>
+<div class="suggestions">
+    <div class="tap">Create an image</div>
+    <div class="tap">Write or edit</div>
+    <div class="tap">Look something up</div>
+</div>
+</div>
+        
+    </div>    
+
+</div>  
+  </div>
+  <script>
+    function togglesidebar(){
+  let sidebar = document.getElementById("sidebar");
+  let main = document.getElementById("main");
+  sidebar.classList.toggle("show");
+  main.classList.toggle("move");
+
+    }
+
+  </script>
+</body>
+</html>
